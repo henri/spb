@@ -137,6 +137,7 @@
 # version 11.5 - check for update lock prior to kicking off the update script sub process - cosmetic enhancment
 # version 11.6 - experimental support for Spaced Linux
 # version 11.7 - added --licence option to display the SPB licence information (GNU GPL v3 or later)
+# version 11.8 - re-added the --class CustomClass options for FireFox instances
 
 ##
 ## configuration of variables
@@ -2496,8 +2497,7 @@ fi
 # check if we are we using firefox, palemoon, librewolf, waterfox or zen (experimental)
 if [[ "${spb_browser_name}" == "firefox" ]] || [[ "${spb_browser_name}" == "palemoon" ]] || [[ "${spb_browser_name}" == "zen" ]] || [[ "${spb_browser_name}" == "librewolf" ]] || [[ "${spb_browser_name}" == "waterfox" ]] || [[ "${spb_browser_name}" == "mullvad" ]] ; then 
     incognito_options="--private-window"
-    # spb_data_browser_specifc_options="--new-instance --no-remote --class CustomClass --profile "
-    spb_data_browser_specifc_options="--new-instance --no-remote --profile "
+    spb_data_browser_specifc_options="--new-instance --no-remote --class CustomClass --profile "
     if [[ "${spb_browser_name}" == "zen" ]] ; then
          spb_data_browser_specifc_options="--new-instance --no-remote --profile "
          if [[ ${os_type} == "darwin" ]] ; then
@@ -2650,4 +2650,6 @@ screen -S "${screen_session_name}" -dm bash -c " \"${spb_browser_path}\" ${brows
 run_post_browser_startup_commands
 
 exit 0
+
+
 
