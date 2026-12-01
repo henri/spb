@@ -1,10 +1,18 @@
 Configuring System Wide Initial Brave Browser Tab Settings (LINUX)
 
+When starting SPB you can bypass the initial preferences file being loaded with the command below : 
+```
+spb --no-first-run
+```
+Below is an example initial_preferences file which you can load onto your system.
+Alter the code as needed with your initial_preferences.
+
 <hr>
 
 ```bash
 # This example will set all ***new*** brave (and brave origin) instances to
 # pull in these initial settings.
+
 
 # This approach makes use of a initial_preferences file to alter default
 # brave settings. These options are able to overridden by a user editing
