@@ -10,7 +10,7 @@ This directory contains extra notes, settings and scripts to assist you with wit
 <hr>
 
   - [start-private-browser.desktop](https://github.com/henri/spb/blob/main/350.extras/start-private-browser.desktop)
-    - Example desktop file (for GNU/LINUX) which facilitates starting SPB via your desktop enviroment
+    - Example desktop file (for GNU/LINUX) which facilitates starting SPB via your desktop environment
     - This desktop file also allows you to set SPB as the default https/http URL handler ([thanks René](https://github.com/henri/spb/blob/main/800.contributors.md))
 
 <hr>
@@ -19,6 +19,13 @@ This directory contains extra notes, settings and scripts to assist you with wit
     - Example script which will create a new brave instance using the ```spb``` command<br>and then proceed with updating [brave components](https://github.com/henri/spb/blob/main/901.notes_browser_specific.md) and then altering various brave settings<br>[browser settings](https://github.com/henri/spb/blob/main/901.notes_browser_specific.md). This is all accomplished using the browsers remote debugging port.
     - Easily installed using the command : ```spb --install-brave-new```
     - Create a new Brave instance configured using this script : ```spb-brave-new```
+
+    <br>
+    <div align="left">
+    <img src="https://github.com/henri/spb/blob/gh-pages/spb-brave-new.gif?raw=true" width="800">
+    </div>
+
+    
 <hr>
 
   - [linux_sand_boxing_notes.txt](https://github.com/henri/spb/blob/main/350.extras/linux_sandboxing_notes.txt)
