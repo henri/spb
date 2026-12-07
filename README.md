@@ -78,10 +78,10 @@ More than just software. This project also attempts to be an reference for anyon
 
 <br/>
 
-<hr>
+<hr><br>
 <p align="center">SPB features extensive online documentation.<br><b>Looking for something specific?</b> &nbsp; Check out the helpful <a href="https://github.com/henri/spb/blob/main/README_INDEX.md">SPB Index</a>.</p>
 <p align="center">&nbsp; Wondering why SPB is important? &nbsp;<br> Check out out the "<a href="https://github.com/henri/spb/blob/main/README.md#raising_hand-why-is-spb-needed">Why SPB is needed?</a>" section below.</p>
-
+<br>
 <hr>
 
 
