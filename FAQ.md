@@ -40,33 +40,33 @@ start-private-browser --browser firefox
        ```
    - Add the following into that file to set FireFox as the default browser on macOS.
      
-     Alter as required for your prefered browser and operating system preference.
+     Alter as required for your preferred browser and operating system preference.
        ```
        export spb_browser_name="firefox"
        export spb_browser_path=/"Applications/Firefox.app/Contents/MacOS/firefox"
        ```
-   > <sub>Even with this set in the configuration file, it is possible to temporarily overide the prefered browser using the [CLI options](https://github.com/henri/spb/blob/main/README.md#sunrise-browser-support)</sub>
+   > <sub>Even with this set in the configuration file, it is possible to temporarily override the preferred browser using the [CLI options](https://github.com/henri/spb/blob/main/README.md#sunrise-browser-support)</sub>
 
 #### Preventing and Limiting Telemetry Data
 
-   - [Little Snitch](https://obdev.at/products/littlesnitch/index.html) is a possible appraoch for macOS and some desktop distributions of LINUX. Keep in mind that this is a closed source project.
+   - [Little Snitch](https://obdev.at/products/littlesnitch/index.html) is a possible approach for macOS and some desktop distributions of LINUX. Keep in mind that this is a closed source project.
    
    - [Open Snitch](https://github.com/evilsocket/opensnitch) is an approach for many LINUX distributions
    
    - Using a VPN, proxy or proxychain is a way to have telemetry data flowing from a different IP address.
    
-   - Brave Specific Teletery
+   - Brave Specific Telemetry
 
        - [This Reddit post](https://www.reddit.com/r/brave_browser/comments/n71we0/just_helping_everybody_out_how_to_disable_all/) proposes blocking various domains
        
-       - [Comment on this open issue](https://github.com/brave/brave-browser/issues/48604) and request that disabeling telemetry have a command line switch or enviroment vartiable added as a new feature.
+       - [Comment on this open issue](https://github.com/brave/brave-browser/issues/48604) and request that disabling telemetry have a command line switch or environment variable added as a new feature.
 
 
 #### What is '[easy-as](https://github.com/henri/spb/blob/main/README.md#lock--spb-start-private-browser)'?
-Easy-as is one of many classic kiwi expressions. Private-as is the SPB motto!
+Easy-as is one of many classic kiwi expressions. [Private-as](https://github.com/henri/spb#shield-privacy) is the SPB motto!
 
 <sub>[Kent](https://learntolanguage.com/about/) from [learn to language](https://learntolanguage.com/new-zealand-slang-101-your-guide-to-kiwi-expressions/)
-puts it better than I ever could so there is a helpful quote of his wonderful writing skills showing examples of how Kiwis will add 'as' to words / incorporate into sentances. Learn more about being [private as](http://github.com/henri/spb) with your web browsing.</sub>
+puts it better than I ever could so there is a helpful quote of his wonderful writing skills showing examples of how Kiwis will add 'as' to words / incorporate into sentences. Learn more about being [private as](http://github.com/henri/spb) with your web browsing.</sub>
 
 <br>
 
@@ -82,5 +82,5 @@ puts it better than I ever could so there is a helpful quote of his wonderful wr
 >    I'm hungry as, I haven't eaten all day.
 >    I'm tired as = I'm really tired
 >  ````
-Quoted from [learn to language](https://learntolanguage.com/new-zealand-slang-101-your-guide-to-kiwi-expressions/). Visiting this site to learn more New Zealand slang is highly reccomended ; if you want to hit the ground running (in terms of your understanding) when visiting New Zealand for the first time!
+Quoted from [learn to language](https://learntolanguage.com/new-zealand-slang-101-your-guide-to-kiwi-expressions/). Visiting this site to learn more New Zealand slang is highly recommended ; if you want to hit the ground running (in terms of your understanding) when visiting New Zealand for the first time!
 
