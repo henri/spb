@@ -1143,6 +1143,8 @@ Use this link to access the [SPB FAQ](https://github.com/henri/spb/blob/main/FAQ
 ### :rocket: Contributing to the project
 In order to protect users of this project all contributors must comply with the [Developer Certificate of Origin](https://developercertificate.org). This ensures that all contributions are properly licensed and attributed.
 
+Keep up with project news, ask questions or make suggestions via the [discussions page](https://github.com/henri/spb/discussions).
+
 If you are looking to contribute financially, please instead consider donating to one or more of these organizations : 
   
   - [Ladybrid](https://ladybird.org)
