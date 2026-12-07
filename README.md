@@ -133,7 +133,7 @@ With SPB installed you may run the following command (or more precisly an [spb-f
   - Supports running on a remote or isolated machine for increased sandbox protection
   - Browser internet connectivity control
     - [proxy access](https://github.com/henri/spb/blob/main/README.md#proxy-settings)
-    - pre and post browser load scripting hooks
+    - pre and post browser load [scripting hooks](https://github.com/henri/spb/blob/main/README.md#available-enviroment-varables-spb-configuration-file)
     - auto-starting of [Tor](https://github.com/henri/spb/blob/main/README.md#fish-shell-wrappers) network
     - repeatable browser [configuration examples](https://github.com/henri/spb/tree/main/300.configuration-examples)
   - [Licensed](https://github.com/henri/spb/blob/main/README.md#memo-licensing-terms-of-use-and-legal) under GNU GPL, ensuring your rights (as a user of this software) are respected.
