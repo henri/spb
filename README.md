@@ -114,13 +114,13 @@ With SPB installed you may run the following command (or more precisly an [spb-f
   - [Create](https://github.com/henri/spb/blob/main/README.md#bookmark_tabs-usage) multiple [isolated web browser instances](https://github.com/henri/spb/blob/main/README.md#sailboat-what-are-isolated-web-sessions)
   - Reliable browser [templating](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) system
      - providing task isolation
-     - browser customisation
+     - browser customization
      - isolated [cookie](https://github.com/henri/spb/blob/main/README.md#cookie-what-are-cookies) storage
      - repeatable browser configuration
      - sharing of browser [templates](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) between systems
   - Support for [multiple web browsers](https://github.com/henri/spb/blob/main/README.md#sunrise-browser-support)
-  - Compatabilty with [many](https://github.com/henri/spb/blob/main/README.md#triangular_flag_on_post-compatibility) operating systems
-  - Stright forward [install](https://github.com/henri/spb/blob/main/README.md#floppy_disk-installation), [update](https://github.com/henri/spb/blob/main/README.md#bookmark_tabs-usage) and [removal](https://github.com/henri/spb/blob/main/README.md#bookmark_tabs-usage) process
+  - Compatibility with [many](https://github.com/henri/spb/blob/main/README.md#triangular_flag_on_post-compatibility) operating systems
+  - Straight forward [install](https://github.com/henri/spb/blob/main/README.md#floppy_disk-installation), [update](https://github.com/henri/spb/blob/main/README.md#bookmark_tabs-usage) and [removal](https://github.com/henri/spb/blob/main/README.md#bookmark_tabs-usage) process
   - [Privacy](https://github.com/henri/spb/blob/main/README.md#shield-telemetry-and-privacy) respecting
   - Extensive customization and automation options
       - [configuration file](https://github.com/henri/spb/blob/main/README.md#spb-configuration-file)
@@ -131,6 +131,9 @@ With SPB installed you may run the following command (or more precisly an [spb-f
       - custom scripts
       - [automation scripts](https://github.com/henri/spb/tree/main/350.extras)
   - Supports running on a remote or isolated machine for increased sandbox protection
+  - Internet Connectivity Control
+    - [Proxy Access](https://github.com/henri/spb/blob/main/README.md#proxy-settings)
+    - Pre and Post Browser Load Scripting Hook Support
   - [Licensed](https://github.com/henri/spb/blob/main/README.md#memo-licensing-terms-of-use-and-legal) under GNU GPL, ensuring your rights (as a user of this software) are respected.
 
 
