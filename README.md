@@ -74,7 +74,7 @@ SPB features built-in support for a growing list of [operating systems](https://
 
 <br/>
 
-More than just software. This project also attempts to be an reference for anyone interested in learning more about web browser basics ; in particular the focus of this projects documentation is related to privacy as it relates to web browsers. The SPB project welcomes constructive [contributions](https://github.com/henri/spb/blob/main/800.contributors.md) (big and small).
+More than just software. This project also attempts to be an reference for anyone interested in learning more about web browser basics ; in particular the focus of this projects documentation is related to [privacy](https://github.com/henri/spb#shield-privacy) as it relates to web browsers. The SPB project welcomes constructive [contributions](https://github.com/henri/spb/blob/main/800.contributors.md) (big and small).
 
 <br/>
 
