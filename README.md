@@ -131,9 +131,10 @@ With SPB installed you may run the following command (or more precisly an [spb-f
       - custom scripts
       - [automation scripts](https://github.com/henri/spb/tree/main/350.extras)
   - Supports running on a remote or isolated machine for increased sandbox protection
-  - Internet Connectivity Control
-    - [Proxy Access](https://github.com/henri/spb/blob/main/README.md#proxy-settings)
-    - Pre and Post Browser Load Scripting Hook Support
+  - Internet connectivity control
+    - [proxy access](https://github.com/henri/spb/blob/main/README.md#proxy-settings)
+    - pre and post browser load scripting hooks
+    - auto-starting of tor network (with Brave)
   - [Licensed](https://github.com/henri/spb/blob/main/README.md#memo-licensing-terms-of-use-and-legal) under GNU GPL, ensuring your rights (as a user of this software) are respected.
 
 
