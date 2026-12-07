@@ -134,7 +134,7 @@ With SPB installed you may run the following command (or more precisly an [spb-f
   - Internet connectivity control
     - [proxy access](https://github.com/henri/spb/blob/main/README.md#proxy-settings)
     - pre and post browser load scripting hooks
-    - auto-starting of tor network (with Brave)
+    - auto-starting of [Tor](https://github.com/henri/spb/blob/main/README.md#fish-shell-wrappers) network
   - [Licensed](https://github.com/henri/spb/blob/main/README.md#memo-licensing-terms-of-use-and-legal) under GNU GPL, ensuring your rights (as a user of this software) are respected.
 
 
