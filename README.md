@@ -382,7 +382,7 @@ rm -ri ~/.config/fish/completions/spb-update.bash.fish
 
 SPB is a useful tool which is able to assist you in your privacy journey. Below are important links to sections of this documentation and external resources regarding SPB and your privacy. Like any tool, it is important to spend time learning the basics so you understand when and how it will assist you with your privacy, as well as the limitations. 
 
-With modern web browsers being amongst the most complex software systems in existence ; selecting open source option is and running this browser on an open source operating system is highly recommended. SPB is able to help you manage your web browser instances.
+With modern web browsers being amongst the most complex software systems in existence ; selecting open source option is and running this browser on an open source operating system is highly recommended. SPB is able to help you manage your web browser instances and how they connect to the internet.
 
 Information available via the links below will assist you with forming a deeper understanding of SPB : 
 
