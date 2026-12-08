@@ -31,7 +31,7 @@ This directory contains extra notes, settings and scripts to assist you with wit
 
   - [linux_sand_boxing_notes.txt](https://github.com/henri/spb/blob/main/350.extras/linux_sandboxing_notes.txt)
     - Information and examples relating to opening your [SPB](https://github.com/henri/spb) browser instance within a sandboxed filesystem.
-    - Useful if you want to run on browser instances on a local system ; while limiting browser instance access to the entire local file system.
+    - Useful if you want to run on browser instances on the local system while limiting browser access to a subset of the file system.
 
 <hr>
 
