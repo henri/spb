@@ -22,7 +22,7 @@ This directory contains extra notes, settings and scripts to assist you with wit
 
     <br>
     <div align="left">
-    <img src="https://github.com/henri/spb/blob/gh-pages/spb-brave-new.gif?raw=true" width="800">
+    <a href="https://github.com/henri/spb/blob/gh-pages/spb-brave-new.gif"><img src="https://github.com/henri/spb/blob/gh-pages/spb-brave-new.gif?raw=true" width="800"></a>
     </div>
 
     
