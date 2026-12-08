@@ -16,7 +16,8 @@ This directory contains extra notes, settings and scripts to assist you with wit
 <hr>
 
   - [brave-new.bash](https://github.com/henri/spb/blob/main/350.extras/brave-new.bash)
-    - Example script which will create a new brave instance using the ```spb``` command<br>and then proceed with updating [brave components](https://github.com/henri/spb/blob/main/901.notes_browser_specific.md) and then altering various brave settings<br>[browser settings](https://github.com/henri/spb/blob/main/901.notes_browser_specific.md). This is all accomplished using the browsers remote debugging port.
+    - Example script which will create a new brave instance using the ```spb``` command<br>and then proceed with updating [brave components](https://github.com/henri/spb/blob/main/901.notes_browser_specific.md) and then altering various brave settings<br>[browser settings](https://github.com/henri/spb/blob/main/901.notes_browser_specific.md). This is all accomplished via the browsers remote debugging port.
+    - Example script supports multiple browsers running multiple browser debugging ports.
     - Easily installed using the command : ```spb --install-brave-new```
     - Create a new Brave instance configured using this script : ```spb-brave-new```
 
