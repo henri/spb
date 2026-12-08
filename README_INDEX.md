@@ -10,7 +10,7 @@ SPB is your [web browser](https://github.com/henri/spb/blob/main/README.md#sunri
 
 SPB is tightly connected with the [FISH](https://fishshell.com/) shell *(hence all the ocean references)*. When you install SPB a number of [fish functions](https://github.com/henri/spb/blob/main/README.md#fish-shell-wrappers) will be automatically setup. These functions are able to assist you with accessing the web from the comfort of your terminal.
 
-The SPB built-in [templating](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) sub-system provides a layer of control over research, testing, development, general web browsing and [much more](https://github.com/henri/spb/blob/main/README.md#raising_hand-why-is-spb-needed). SPB allows the creation, editing and loading of browser templates. This sub system offers rapid setup of custom isolated browser environments for manual or automated web activity - dive in the water is fine!
+The SPB built-in [templating](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) sub-system provides a layer of control over research, testing, development, general web browsing and [much more](https://github.com/henri/spb/blob/main/README.md#raising_hand-why-is-spb-needed). SPB allows the creation, editing and loading of browser templates. This sub system offers rapid setup of custom isolated browser environments for manual and automated web activities - dive in the water is fine!
 
 # :anchor: SPB Readme : Table of Contents
 
