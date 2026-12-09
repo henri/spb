@@ -74,6 +74,10 @@ SPB features built-in support for a growing list of [operating systems](https://
 
 <br/>
 
+This project is primary written in BASH, with some FISH and AppleScript about as well. The project has many external dependencies the foremost being the web browser which is typically the primary tool used after invoking ```spb``` from the command line. The external dependencies also do much of actual work such as installing and updating the code. You can think of SPB as a high level manager which glues together many other tools.
+
+<br/>
+
 More than just software. This project also attempts to be an reference for anyone interested in learning more about web browser basics ; in particular the focus of this projects documentation is related to [privacy](https://github.com/henri/spb#shield-privacy) as it relates to web browsers. The SPB project welcomes constructive [contributions](https://github.com/henri/spb/blob/main/800.contributors.md) (big and small).
 
 <br/>
