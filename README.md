@@ -103,7 +103,16 @@ With SPB installed you may run the following command (or more precisly an [spb-f
 > Works as a generic wrapper script around your installed browser (e.g., Brave, Firefox, Chromium), passing in flags like private/incognito mode, profile dir, and more.
 > ```<snip>```
 
-<sub>Perplexity now is only really usable with an account ; which makes the ```spb-pai``` tool a lot less useful. Instead try ```spb-ddg-ai "tell me about spb the private browser script wrapper"```</sub>
+<sub>
+Perplexity now is only really usable with an account ; which makes the ```spb-pai``` tool a lot less useful. 
+Instead try : ```spb-ddg-ai "tell me about spb the private browser script wrapper"```
+
+If you want to use Perplexity it is not recommended that you login to use Perplexity within an SPB a template : 
+```spb --standard --new-template perplexity```
+
+</sub>
+
+
 
 <br><br>
 
