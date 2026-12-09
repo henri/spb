@@ -103,14 +103,18 @@ With SPB installed you may run the following command (or more precisly an [spb-f
 > Works as a generic wrapper script around your installed browser (e.g., Brave, Firefox, Chromium), passing in flags like private/incognito mode, profile dir, and more.
 > ```<snip>```
 
-<sub>
-Perplexity now is only really usable with an account ; which makes the ```spb-pai``` tool a lot less useful. 
+Note, Perplexity now is only usable when you are signed in with an account ; which makes the ```spb-pai``` tool a lot less useful.
+
 Instead try : ```spb-ddg-ai "tell me about spb the private browser script wrapper"```
 
-If you want to use Perplexity it is not recommended that you login to use Perplexity within an SPB a template : 
-```spb --standard --new-template perplexity```
+> SPB means Start Private Browser. It’s an open-source Bash command-line wrapper that launches separate browser sessions
+> Brave is the default session, with other browsers being configurable via a template sub-system.
+> The idea is to keep browsing tasks isolated; by default, SPB removes the session’s browser data when you close it.
+> It also includes Fish-shell helpers and options for automation and custom browser settings. 
 
-</sub>
+If you want to use Perplexity, it is now recommended that you login to use Perplexity within an SPB isolated template session :
+
+Creates a new template called *"perplexity"* : ```spb --standard --new-template perplexity```
 
 
 
