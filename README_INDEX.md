@@ -6,11 +6,24 @@
 # 🏖️ Welcome to SPB
 SPB is your **[web browser](https://github.com/henri/spb/blob/main/README.md#sunrise-browser-support)** *[command line](https://en.wikipedia.org/wiki/Command-line_interface)* management interface.
 
-[Harness the power](https://github.com/henri/spb/blob/main/README.md#shield-privacy) of [isolated web sessions](https://github.com/henri/spb/blob/main/README.md#sailboat-what-are-isolated-web-sessions) with SPB. Every time you run [```spb```](https://github.com/henri/spb#fish-shell-wrappers) a new browser instance ([Brave](https://brave.com/) is the default) will be spawned within a [screen](https://www.gnu.org/software/screen/) session. When you close the browser, [SPB will delete all <b>web</b> data](https://github.com/henri/spb/blob/main/README.md#shield-privacy) related to that browser session.
+ **- Dive in the water is fine! -**
 
-SPB is tightly connected with the [FISH](https://fishshell.com/) shell *(hence all the ocean references)*. When you install SPB a number of [fish functions](https://github.com/henri/spb/blob/main/README.md#fish-shell-wrappers) will be configured. These fish functions are able to assist you with accessing the web from the comfort of your terminal.
+  - [Harness the power](https://github.com/henri/spb/blob/main/README.md#shield-privacy) of [isolated web sessions](https://github.com/henri/spb/blob/main/README.md#sailboat-what-are-isolated-web-sessions).
+  
+  - Spawn a new isolated browser<sup> *</sup> instance by running : [```spb```](https://github.com/henri/spb#fish-shell-wrappers) 
 
-The SPB built-in [templating](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) sub-system provides a layer of control over research, testing, development, general web browsing and [much more](https://github.com/henri/spb/blob/main/README.md#raising_hand-why-is-spb-needed). SPB offers the creation and loading of browser templates. Templates are on system isolated browser environments. Loading a template gives you rapid setup of custom browser environments for manual and automated web activities - dive in the water is fine!
+  - Close that browser instance to delete<sup> **</sup> associated web data 
+  
+  - Tight [FISH](https://fishshell.com/)<sup> ***</sup> shell integration assists you with management of your web browser sessions.
+
+  - Built-in [templating](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) provides [additional layers of control](https://github.com/henri/spb/blob/main/README.md#raising_hand-why-is-spb-needed) over your web browsing environments.  
+  
+  - Templates provide rapid setup of custom browser environments *(for manual and automated web browser activities)*
+
+<br>
+
+
+<br>
 
 # :anchor: SPB Readme : Table of Contents
 
@@ -42,7 +55,6 @@ The SPB built-in [templating](https://github.com/henri/spb/blob/main/README.md#s
 - [Links and External Resources](https://github.com/henri/spb/blob/main/README.md#earth_asia-external-resources)
 
 # ⛵ Smooth Sailing
-<br>
 
 
 <div align="left">
@@ -62,6 +74,16 @@ The SPB built-in [templating](https://github.com/henri/spb/blob/main/README.md#s
 [![macOS](https://raw.githubusercontent.com/henri/spb/refs/heads/gh-pages/camo-proxy-bypass-macos.svg)](https://www.apple.com/macos)
 
 </div>
+
+<br><br>
+
+# :ocean: Fine print
+
+<sub> * [Brave](https://brave.com/) is the default<br></sub>
+<sub> ** By default, SPB [deletes web related data](https://github.com/henri/spb/blob/main/README.md#warning-disclaimer) upon browser close ; data is deleted from your the local system<br></sub>
+<sub> *** Hence all the ocean references<br></sub>
+
+
 
 
 
