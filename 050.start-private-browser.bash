@@ -1707,7 +1707,7 @@ function run_post_browser_startup_commands() {
     return 0
 }
 
-# suggest possible template browser matches
+# suggest possible template matches for other browsers - consider fuzzy search in the future?
 function suggest_possible_templates() {
     local template_argument="${1}" template_name="${2}"
     local browser_name_suggestion browser_name_matches
