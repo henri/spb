@@ -818,7 +818,6 @@ function list_defaut_configuration_enviroment_variables() {
             echo ""
         fi
     fi
-    echo hello
     echo "#----------------------------------------------------"
     grep "# export spb_" ${script_exectable} | grep -v "grep" | sed '/spb_template_standard_mode/s/^/#----------------------------------------------------\n/'
     echo "#----------------------------------------------------"
@@ -2689,4 +2688,5 @@ screen -S "${screen_session_name}" -dm bash -c " \"${spb_browser_path}\" ${brows
 run_post_browser_startup_commands
 
 exit 0
+
 
