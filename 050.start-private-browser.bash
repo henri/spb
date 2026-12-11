@@ -1966,7 +1966,7 @@ for arg in "$@" ; do
                 if ! [ -d ${use_template_dir_absolute} ] ; then
                     echo ""
                     echo "ERROR! : Using the ${arg} option requires specifying a template name"
-                    echo "         which matches an existing template."
+                    echo "         which is an exact match for an existing template."
                     echo ""
                     echo "         The template specified was not found : "
                     echo "         ${template_dir_parent}/${use_template_dir_name}"
@@ -1988,11 +1988,14 @@ for arg in "$@" ; do
       else
           echo ""
           echo "ERROR! : Using the ${arg} option requires specifying a template name"
-          echo "         for an existing template directory."
+          echo "         which is an exact match for an existing template."
           echo ""
           echo "         Run command below for list of valid templates : "
           echo "         ~/bin/start-private-browser.bash --list-templates"
           echo ""
+          if [[ "${quiet_mode}" != "true" ]] ; then
+              suggest_possible_templates "${arg}" "${use_template_dir_name}"
+          fi
           exit -77
       fi
   fi
@@ -2682,5 +2685,3 @@ screen -S "${screen_session_name}" -dm bash -c " \"${spb_browser_path}\" ${brows
 run_post_browser_startup_commands
 
 exit 0
-
-
