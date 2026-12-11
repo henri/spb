@@ -138,7 +138,8 @@
 # version 11.6 - experimental support for Spaced Linux
 # version 11.7 - added --licence option to display the SPB licence information (GNU GPL v3 or later)
 # version 11.8 - re-added the --class CustomClass options for FireFox instances
-# version 11.9 - basic suggestions added when requesting to edit or load a template which is not a direct match
+# version 11.9 - basic suggestions added when requesting to edit or load a template which is available but not for the selected browser
+# version 12.0 - bug fixes - related to recursive calls of SPB
 
 ##
 ## configuration of variables
@@ -187,6 +188,7 @@ skip_arg="false"
 pre_skip_arg="false"
 super_pre_skip_arg="false"
 pre_arg_scan_proceed="true"
+script_exectable="$0"
 
 read_from_stdin="true"
 standard_input_data=""
@@ -816,8 +818,9 @@ function list_defaut_configuration_enviroment_variables() {
             echo ""
         fi
     fi
+    echo hello
     echo "#----------------------------------------------------"
-    grep "# export spb_" $0 | grep -v "grep" | sed '/spb_template_standard_mode/s/^/#----------------------------------------------------\n/'
+    grep "# export spb_" ${script_exectable} | grep -v "grep" | sed '/spb_template_standard_mode/s/^/#----------------------------------------------------\n/'
     echo "#----------------------------------------------------"
     if [[ "${verbose_mode}" == "true" ]] ; then
         echo ""
@@ -1709,12 +1712,13 @@ function run_post_browser_startup_commands() {
 
 # suggest possible template matches for other browsers - consider fuzzy search in the future?
 function suggest_possible_templates() {
-    local template_argument="${1}" template_name="${2}"
+    local template_argument="${1}" 
+    local template_name="${2}"
     local browser_name_suggestion browser_name_matches
     local first_browser_help="true"
     local s="" one_of="" other_browsers="another browser" a_template="A template" that="that" was="was" a="a "
     # check for any browsers which match the provided template name (eg. not just the browser we are using)
-    browser_name_matches=$( ${0} --list-templates --quite | grep "${template_name}" | awk '{print $1}' )
+    browser_name_matches="$( ${script_exectable} --template-path "${template_dir_base}" --list-templates --quite | grep "${template_name}" | awk '{print $1}' )"
     if [[ "${browser_name_matches}" == "" ]] || [[ "${template_name}" == "" ]] ; then return ; fi
     if (( $(wc -w <<< "$browser_name_matches") > 1 )) ; then 
         one_of="one of " ; s="s" ; other_browsers="for other browsers"
@@ -2201,15 +2205,15 @@ function report_general_browser_lock_file_information() {
     echo "             Currently running SPB session list : "
     # list the running spb sessions on this system and highlight the locked file with grep
     if [[ "${spb_screen_identifier_error_read_message}" == "${spb_screen_session_template_lock_identifier}" ]] ; then
-        $0 --list | sed 's/^[0-9][0-9]*\.//' | sed 's/^/                 /' 
+        ${script_exectable} --list | sed 's/^[0-9][0-9]*\.//' | sed 's/^/                 /' 
     else
-        $0 --list | sed 's/^[0-9][0-9]*\.//' | grep --color=always -e '^' -e ${spb_screen_session_template_lock_identifier} | sed 's/^/                 /' 
+        ${script_exectable} --list | sed 's/^[0-9][0-9]*\.//' | grep --color=always -e '^' -e ${spb_screen_session_template_lock_identifier} | sed 's/^/                 /' 
     fi
     echo ""
     # check the running spb sessions and see if there is a match for the lock file
     template_lock_file_culprit_found_in_running_spb_session="false"
     if [[ "${spb_screen_identifier_error_read_message}" != "$spb_screen_session_template_lock_identifier" ]] ; then
-        template_lock_file_culprit_found_in_running_spb_session=$( $0 --list | sed 's/^[0-9][0-9]*\.//' | grep -x "${spb_screen_session_template_lock_identifier}" > /dev/null && echo "true")
+        template_lock_file_culprit_found_in_running_spb_session=$( ${script_exectable} --list | sed 's/^[0-9][0-9]*\.//' | grep -x "${spb_screen_session_template_lock_identifier}" > /dev/null && echo "true")
     fi
     if [[ ${template_lock_file_culprit_found_in_running_spb_session} != "true" ]] ; then
         echo "         The SPB session identifier which reportedly locked this"
@@ -2237,7 +2241,7 @@ function report_general_browser_lock_file_information() {
         echo "         If you are sure your browser has exited ; wait a little"
         echo "         longer and then try re-running your command."
         echo ""
-        process_id_to_kill=$($0 --list | grep "${spb_screen_session_template_lock_identifier}" | awk -F "." '{print $1}')
+        process_id_to_kill=$(${script_exectable} --list | grep "${spb_screen_session_template_lock_identifier}" | awk -F "." '{print $1}')
         if [[ ${process_id_to_kill} != "" ]] ; then
             echo "         IMPORTANT NOTE : Rather than issuing either of the commands below. It is strongly"
             echo "         recommended that you simply wait for the browser to shutdown gracefully ; in order"
@@ -2685,3 +2689,4 @@ screen -S "${screen_session_name}" -dm bash -c " \"${spb_browser_path}\" ${brows
 run_post_browser_startup_commands
 
 exit 0
+
