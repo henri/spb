@@ -138,6 +138,7 @@
 # version 11.6 - experimental support for Spaced Linux
 # version 11.7 - added --licence option to display the SPB licence information (GNU GPL v3 or later)
 # version 11.8 - re-added the --class CustomClass options for FireFox instances
+# version 11.9 - basic suggestions added when requesting to edit or load a template which is not a direct match
 
 ##
 ## configuration of variables
@@ -1706,6 +1707,31 @@ function run_post_browser_startup_commands() {
     return 0
 }
 
+# suggest possible template browser matches
+function suggest_possible_templates() {
+    local template_argument="${1}" template_name="${2}"
+    local browser_name_suggestion browser_name_matches
+    local first_browser_help="true"
+    local s="" one_of="" other_browsers="another browser" a_template="A template" that="that" was="was" a="a "
+    # check for any browsers which match the provided template name (eg. not just the browser we are using)
+    browser_name_matches=$( ${0} --list-templates --quite | grep "${template_name}" | awk '{print $1}' )
+    if [[ "${browser_name_matches}" == "" ]] || [[ "${template_name}" == "" ]] ; then return ; fi
+    if (( $(wc -w <<< "$browser_name_matches") > 1 )) ; then 
+        one_of="one of " ; s="s" ; other_browsers="for other browsers"
+        a_template="Templates" ; that="one of those" ; was="were" ; a=""
+    fi
+    original_arguments_stripped=$(echo ${args[@]} | sed -E 's/(^|[[:space:]])--browser[[:space:]]+[^[:space:]]+//g' )
+    while IFS= read -r browser_name_suggestion ; do
+        if [[ "${first_browser_help}" == "true" ]] ; then
+            echo "         $a_template matching \"${template_name}\" ${was} detected on this system for ${a}different browser${s}."
+            echo "         Specifing ${that} browser${s} may help? Consider ${one_of}the following command${s} :"
+        fi
+        echo "         spb --browser ${browser_name_suggestion} ${original_arguments_stripped}"
+        first_browser_help="false"
+    done <<< $(echo ${browser_name_matches} | tr " " "\n")
+    echo ""
+}
+
 # show available spb templates
 if [[ ${spb_list_templates} == "true" ]] ; then
     # if [[ ${index} != 0 ]] || [[ ${num_args} -gt 1 ]]; then
@@ -1948,6 +1974,9 @@ for arg in "$@" ; do
                     echo "         List available templates with the command below : "
                     echo "         ${0} --list-templates"
                     echo ""
+                    if [[ "${quiet_mode}" != "true" ]] ; then
+                        suggest_possible_templates "--template" "${use_template_dir_name}"
+                    fi
                     exit -78
                 fi
                 # check that the directory is accessable
@@ -2291,6 +2320,9 @@ if [[ "${edit_template_dir_name}" != "" ]] ; then
         echo "         List available tempaltes with the command below :"
         echo "         start-private-browser --list-templates"
         echo ""
+        if [[ "${quiet_mode}" != "true" ]] ; then
+            suggest_possible_templates "--edit-template" "${edit_template_dir_name}"
+        fi
         exit -53
     fi
     # create the lock file to prevent others from editing
@@ -2650,6 +2682,5 @@ screen -S "${screen_session_name}" -dm bash -c " \"${spb_browser_path}\" ${brows
 run_post_browser_startup_commands
 
 exit 0
-
 
 
