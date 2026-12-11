@@ -7,6 +7,7 @@
 SPB is your **[web browser](https://github.com/henri/spb/blob/main/README.md#sunrise-browser-support)** *[command line](https://en.wikipedia.org/wiki/Command-line_interface)* management interface.
 
  **- Dive in the water is fine! -**
+ <br>
 
   - [Harness the power](https://github.com/henri/spb/blob/main/README.md#shield-privacy) of [isolated web sessions](https://github.com/henri/spb/blob/main/README.md#sailboat-what-are-isolated-web-sessions).
   
