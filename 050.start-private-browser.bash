@@ -140,6 +140,7 @@
 # version 11.8 - re-added the --class CustomClass options for FireFox instances
 # version 11.9 - basic suggestions added when requesting to edit or load a template which is available but not for the selected browser
 # version 12.0 - bug fixes - related to recursive calls of SPB
+# version 12.1 - improvments relating to helpful output suggestions for editing and loading tempaltes
 
 ##
 ## configuration of variables
@@ -1713,16 +1714,43 @@ function run_post_browser_startup_commands() {
 function suggest_possible_templates() {
     local template_argument="${1}" 
     local template_name="${2}"
-    local browser_name_suggestion browser_name_matches
-    local first_browser_help="true"
+    local browser_name_suggestion browser_name_matches current_browser="" browser_name_matches_supported=""
+    local first_browser_help="true" key="" browser_list_unique="" multi_browser_support_match="false"
     local s="" one_of="" other_browsers="another browser" a_template="A template" that="that" was="was" a="a "
+    
+    # do nothing if multi-browser support is not enabled
+    if [[ "${spb_default_multi_browser_support}" != "true" ]] ; then return 0 ; fi
+    
     # check for any browsers which match the provided template name (eg. not just the browser we are using)
     browser_name_matches="$( ${script_exectable} --template-path "${template_dir_base}" --list-templates --quite | grep "${template_name}" | awk '{print $1}' )"
+    
+    # exit if the browser name is not found or if the template name is not found
     if [[ "${browser_name_matches}" == "" ]] || [[ "${template_name}" == "" ]] ; then return ; fi
-    if (( $(wc -w <<< "$browser_name_matches") > 1 )) ; then 
+    
+    # build list of known browsers for suggestions (if using custom browser, then the path will also need to be specified)
+    for key in "${!spb_default_browser_data[@]}"; do
+        if [[ $( echo "${key}" | awk -F ":" '{print $2}' | grep "${os_type}" ) ]] ; then
+            spb_default_browser_list="${key%%:*}\n${spb_default_browser_list}"
+        fi
+    done
+    browser_list_unique=$(echo -e ${spb_default_browser_list} | awk 'NF' | sort -u)
+    for current_browser in ${browser_list_unique} ; do
+        for current_browser_inner_loop in ${browser_name_matches} ; do
+            if [[ "${current_browser}" == "${current_browser_inner_loop}" ]] ; then 
+                multi_browser_support_match="true"
+                browser_name_matches_supported+="${current_browser_inner_loop:+${browser_name_matches_supported:+ }$current_browser_inner_loop}"
+            fi
+        done
+    done
+    if [[ "${multi_browser_support_match}" == "false" ]] ; then return 0 ; fi
+    
+    # text replacements based upon multiple browsers with templates
+    if (( $(wc -w <<< "$browser_name_matches_supported") > 1 )) ; then 
         one_of="one of " ; s="s" ; other_browsers="for other browsers"
         a_template="Templates" ; that="one of those" ; was="were" ; a=""
     fi
+
+    # provide what is hopefully helpful output to load the template you are looking to load
     original_arguments_stripped=$(echo ${args[@]} | sed -E 's/(^|[[:space:]])--browser[[:space:]]+[^[:space:]]+//g' )
     while IFS= read -r browser_name_suggestion ; do
         if [[ "${first_browser_help}" == "true" ]] ; then
@@ -1731,7 +1759,7 @@ function suggest_possible_templates() {
         fi
         echo "         spb --browser ${browser_name_suggestion} ${original_arguments_stripped}"
         first_browser_help="false"
-    done <<< $(echo ${browser_name_matches} | tr " " "\n")
+    done <<< $(echo ${browser_name_matches_supported} | tr " " "\n")
     echo ""
 }
 
@@ -2688,5 +2716,3 @@ screen -S "${screen_session_name}" -dm bash -c " \"${spb_browser_path}\" ${brows
 run_post_browser_startup_commands
 
 exit 0
-
-
