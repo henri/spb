@@ -1227,6 +1227,7 @@ A non comprehensive list of other similar / related projects which have been ide
     - [Kernel Profiles](https://www.kernel.sh/docs/auth/profiles) (not tested / vetted) (license unknown)
     - [Browser profiles](https://agi-cli.sh/docs/browser/profiles) (not tested / vetted) (license unknown)
       - [agi-cli](https://github.com/phnx-labs/agi-cli) (github link)
+    - [Sendwin](https://send.win/) (not tested / vetted) (paid for in browser option) (license unknown)
 
 
 **General**
