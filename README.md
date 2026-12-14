@@ -1230,8 +1230,8 @@ A non comprehensive list of other similar / related projects which have been ide
 
 Paid for commercial SaaS offerings :
 
-  - [Sendwin](https://send.win) (not tested / vetted) (paid for in browser option) (license unknown)
-  - [browserless](https://www.browserless.io/)
+  - [Sendwin](https://send.win) (not tested / vetted) (paid for in browser option) (license unknown) (terms of service unknown)
+  - [browserless](https://www.browserless.io/) (not tested / vetted) (paid for in browser option) (license unknown) (terms of service unknown)
 
 
 **General**
