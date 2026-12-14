@@ -701,12 +701,12 @@ Mild testing has been completed on the following operating systems :
   - <b>GNU/LINUX</b>
       - [Arch](https://archlinux.org/)
         ```
-          sudo pacman -Syu git fish coreutils grep screen pv websocat
+          sudo pacman -Syu git fish coreutils grep screen pv websocat fzf
           yay -S brave-bin
         ```
           - [Athena OS](https://athenaos.org/)
             ```
-              sudo pacman -Syu git fish coreutils grep screen pv websocat
+              sudo pacman -Syu git fish coreutils grep screen pv websocat fzf
               curl -fsS https://dl.brave.com/install.sh | sh
             ```
           - [CachyOS](https://cachyos.org/)
@@ -716,23 +716,23 @@ Mild testing has been completed on the following operating systems :
             ```
           - [EndeavourOS](https://endeavouros.com/)
             ```
-              sudo pacman -Syu git fish coreutils grep screen pv websocat
+              sudo pacman -Syu git fish coreutils grep screen pv websocat fzf
               yay -S brave-bin
             ```
           - [Manjearo](https://manjaro.org/)
             ```
-              sudo pacman -Syu git fish coreutils grep screen pv websocat
+              sudo pacman -Syu git fish coreutils grep screen pv websocat fzf
               curl -fsS https://dl.brave.com/install.sh | sh
             ```
           - [Omarchy](https://omarchy.org/)
             ```
-              sudo pacman -Syu git fish coreutils grep screen pv websocat
+              sudo pacman -Syu git fish coreutils grep screen pv websocat fzf
               yay -S brave-bin
             ```
       - [Debian](https://www.debian.org/) (x86)
         ```
           sudo apt update
-          sudo apt install apt-transport-https curl git fish coreutils grep screen pv
+          sudo apt install apt-transport-https curl git fish coreutils grep screen pv fzf
           sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
           echo "deb [signed-by=/usr/share/keyrings/brave-browser-archive-keyring.gpg arch=amd64] https://brave-browser-apt-release.s3.brave.com/ stable main"|sudo tee /etc/apt/sources.list.d/brave-browser-release.list
           sudo apt update
@@ -740,23 +740,23 @@ Mild testing has been completed on the following operating systems :
         ```
         - [Linux Mint](https://www.linuxmint.com/)
           ```
-            sudo apt-get update && sudo apt-get install git fish coreutils gcp screen
+            sudo apt-get update && sudo apt-get install git fish coreutils gcp screen fZf
             curl -fsS https://dl.brave.com/install.sh | sh
           ```
         - [Spaced Linux](https://spacedlinux.com/)
           ```
-            sudo apt-get update && sudo apt-get install fish coreutils gcp screen
+            sudo apt-get update && sudo apt-get install fish coreutils gcp screen fzf
             curl -fsS https://dl.brave.com/install.sh | sh
           ```
         - [Pop!_OS](https://system76.com/pop/)
           ```
-            sudo apt-get update && sudo apt-get install git fish coreutils gcp screen
+            sudo apt-get update && sudo apt-get install git fish coreutils gcp screen fzf
             curl -fsS https://dl.brave.com/install.sh | sh
           ```
         - [antiX](https://antixlinux.com/)
           ```
             sudo apt update
-            sudo apt install apt-transport-https curl git fish coreutils grep screen pv
+            sudo apt install apt-transport-https curl git fish coreutils grep screen pv fzf
             sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
             echo "deb [signed-by=/usr/share/keyrings/brave-browser-archive-keyring.gpg arch=amd64] https://brave-browser-apt-release.s3.brave.com/ stable main"|sudo tee /etc/apt/sources.list.d/brave-browser-release.list
             sudo apt update
@@ -764,7 +764,7 @@ Mild testing has been completed on the following operating systems :
           ```
       - [Fedora](https://fedoraproject.org/) (x86)
         ```
-          sudo dnf update && sudo dnf install git fish coreutils screen
+          sudo dnf update && sudo dnf install git fish coreutils screen fZf
           curl -fsS https://dl.brave.com/install.sh | sh
         ```
   
@@ -775,11 +775,11 @@ Mild testing has been completed on the following operating systems :
        - MacPorts is the recommend package manager on MacOS to handle SPB dependencies. If you prefer Brew that will also work.
            - MacOS pacakge managers 
                - [MacPorts](https://www.macports.org/)
-                   - ``` sudo port install git fish coreutils pv bash websocat```
+                   - ``` sudo port install git fish coreutils pv bash websocat fzf```
                    - Visit the [Brave website](https://brave.com/download/) and manually install.
                - [Brew](https://brew.sh)
                  ```
-                   brew install git fish coreutils pv bash websocat
+                   brew install git fish coreutils pv bash websocat fzf
                    brew install --cask brave-browser
                  ```
        - macOS 10.15 (and later)
