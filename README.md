@@ -1232,6 +1232,7 @@ Paid for commercial SaaS offerings :
 
   - [Sendwin](https://send.win) (not tested / vetted) (paid for in browser option) (license unknown) (terms of service unknown)
   - [browserless](https://www.browserless.io/) (not tested / vetted) (paid for in browser option) (license unknown) (terms of service unknown)
+    - [browserless](https://github.com/browserless/browserless) (github link)
 
 
 **General**
