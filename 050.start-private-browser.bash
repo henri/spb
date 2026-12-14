@@ -141,6 +141,7 @@
 # version 11.9 - basic suggestions added when requesting to edit or load a template which is available but not for the selected browser
 # version 12.0 - bug fixes - related to recursive calls of SPB
 # version 12.1 - improvments relating to helpful output suggestions for editing and loading tempaltes
+# version 12.2 - further improvements to helpful output when loading or editing tempaltes - now unsupported browser get a little love
 
 ##
 ## configuration of variables
@@ -1726,7 +1727,7 @@ function suggest_possible_templates() {
     
     # exit if the browser name is not found or if the template name is not found
     if [[ "${browser_name_matches}" == "" ]] || [[ "${template_name}" == "" ]] ; then return ; fi
-    
+
     # build list of known browsers for suggestions (if using custom browser, then the path will also need to be specified)
     for key in "${!spb_default_browser_data[@]}"; do
         if [[ $( echo "${key}" | awk -F ":" '{print $2}' | grep "${os_type}" ) ]] ; then
@@ -1742,8 +1743,15 @@ function suggest_possible_templates() {
             fi
         done
     done
+
+    # bottle out if needed / set multi-browser to unsupported_browser
+    if [[ "${multi_browser_support_match}" == "false" ]] ; then 
+        multi_browser_support_match="unsupported_browser"
+        browser_name_matches_supported="${browser_name_matches}"
+    fi
+    # if just one browser is supoprted we provide instructions (even for unsupported browsers)
     if [[ "${multi_browser_support_match}" == "false" ]] ; then return 0 ; fi
-    
+
     # text replacements based upon multiple browsers with templates
     if (( $(wc -w <<< "$browser_name_matches_supported") > 1 )) ; then 
         one_of="one of " ; s="s" ; other_browsers="for other browsers"
@@ -1753,11 +1761,23 @@ function suggest_possible_templates() {
     # provide what is hopefully helpful output to load the template you are looking to load
     original_arguments_stripped=$(echo ${args[@]} | sed -E 's/(^|[[:space:]])--browser[[:space:]]+[^[:space:]]+//g' )
     while IFS= read -r browser_name_suggestion ; do
-        if [[ "${first_browser_help}" == "true" ]] ; then
-            echo "         $a_template matching \"${template_name}\" ${was} detected on this system for ${a}different browser${s}."
-            echo "         Specifing ${that} browser${s} may help? Consider ${one_of}the following command${s} :"
+        if [[ "${multi_browser_support_match}" == "true" ]] ; then
+            if [[ "${first_browser_help}" == "true" ]] ; then
+                echo "         $a_template matching \"${template_name}\" ${was} detected on this system for ${a}different browser${s}."
+                echo "         Specifing ${that} browser${s} may help? Consider ${one_of}the following command${s} :"
+                echo ""
+            fi
+            echo "             spb ${original_arguments_stripped} --browser ${browser_name_suggestion}"
         fi
-        echo "         spb --browser ${browser_name_suggestion} ${original_arguments_stripped}"
+        if [[ "${multi_browser_support_match}" == "unsupported_browser" ]] ; then
+            if [[ "${first_browser_help}" == "true" ]] ; then
+                echo "         $a_template matching \"${template_name}\" ${was} detected on this system for ${a}different browser${s}."
+                echo "         Specifing ${that} unsupported browser${s} and executable path may help?"
+                echo "         Browser${s} with matching templates :"
+                echo ""
+            fi
+            echo "             ${browser_name_suggestion}"
+        fi
         first_browser_help="false"
     done <<< $(echo ${browser_name_matches_supported} | tr " " "\n")
     echo ""
