@@ -196,7 +196,7 @@ for template in claude aws github amazon youtube ; spb --standard --edit-templat
 
 ```
 
-The way SPB accomplishes this isolation is is by storing the browser data directory for each instance in seperate parts of the file system. If you would like to use ```spb``` for more than disposable isolated web sessions, take a look at the [templating subsystem documention](https://github.com/henri/spb/blob/main/README.md#spb-templating-support). 
+The way SPB accomplishes this isolation is is by storing the browser data directory for each instance in separate parts of the file system. If you would like to use ```spb``` for more than disposable isolated web sessions, take a look at the [templating subsystem documention](https://github.com/henri/spb/blob/main/README.md#spb-templating-support). 
 
 
 
@@ -414,7 +414,7 @@ Information available via the links below will assist you with forming a deeper 
   - [Disclaimer](https://github.com/henri/spb/blob/main/README.md#warning-disclaimer) <sub>:star2: important things to understand</sub>
   - [Telemetry and Privacy](https://github.com/henri/spb/blob/main/README.md#shield-telemetry-and-privacy) <sub>:signal_strength:</sub>
   - [DRM](https://github.com/henri/spb/blob/main/README.md#drm-and-privacy) (Digital Rights Management) and Privacy <sub>:oncoming_automobile: trust is a two way street</sub>
-  - [Templating Sub-System](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) <sub>:floppy_disk: web data is preserved in certian template modes</sub>
+  - [Templating Sub-System](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) <sub>:floppy_disk: web data is preserved in certain template modes</sub>
   - [Security and Trust](https://github.com/henri/spb/blob/main/README.md#lock-security-and-trust) <sub>:lock:</sub>
   - [Proxies](https://github.com/henri/spb/blob/main/README.md#proxy-settings) <sub>:arrow_right: :arrows_counterclockwise: :arrow_left: server(s) in the middle</sub>
   - [What are Cookies](https://github.com/henri/spb/blob/main/README.md#cookie-what-are-cookies)
@@ -554,7 +554,7 @@ The built-in template sub-system allows you to list, create, edit and load brows
 
 By default templates are stored in the directory : ~/bin/spb-templates/
 
-> **IMPORTANT NOTE** : <br>Using either "--new-template" or "--edit-template" options will result in data from<br>your websession being saved to your computer. This stored data enables access and<br>loading of the tempalte at a later time.
+> **IMPORTANT NOTE** : <br>Using either "--new-template" or "--edit-template" options will result in data from<br>your web-session being saved to your computer. This stored data enables access and<br>loading of the template at a later time.
 
 To use a template like a standard browser session use the ```--edit-template``` and ```--standard``` options together and the template will act like a standard browser session saving data directly into the template.
 
@@ -569,6 +569,16 @@ To use a template like a standard browser session use the ```--edit-template``` 
 <br/>
 
 Templates allow you to run browsers in a more standard browser mode but to still have isolated instances of a browser running simultaneously. To accomplish this simply create the new templates, then edit those templates. Effectively, you will be able to start separate browser instances but all data will be saved to that template (provided you use the --standard mode option combined with the --edit-tempalte option). When you exit the browser the data will *not* be deleted ; instead (like a typical browser session) data wil be saved :floppy_disk: because you are editing the template in standard mode.
+
+<br>
+
+##### Backup of SPB Template Data
+
+As mentioned [above](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) the default location for SPB template data storage is : ```~/bin/spb-templates/```
+
+To backup your SPB templates this is the directory to backup ; unless you have specified some other locations using the ```--template-path``` argument.
+
+<br>
 
 ##### SPB Auto Standard Mode
 
@@ -639,9 +649,9 @@ start-private-browser --template-path ~/bin/spb-templates
 
 The SPB template file always has the same name in the spb-templates directory ```spb.config``` and the default template path is ```~/bin/spb-templates```. Various options may be set via the spb.config file. The value specified  using the ```--template-path``` option is also the path in which browser templates are read and written.
 
-##### Available Enviroment Varables (SPB Configuration File)
+##### Available Environment Variables (SPB Configuration File)
 
-Run the following command to show available and also currently configured [```spb```](https://github.com/henri/spb) enviroment varibales : 
+Run the following command to show available and also currently configured [```spb```](https://github.com/henri/spb) environment variables : 
 
 ```
 spb --configuration-variables --verbose
@@ -677,7 +687,7 @@ Example SPB [configuration files are available](https://github.com/henri/spb/tre
 
 ##### Missing Options (SPB Configuration File)
 
-If there is an option you wish to modifiy but it is not yet supported [raise an issue](https://github.com/henri/spb/issues) or submit a [pull request](https://github.com/henri/spb/blob/main/README.md#rocket-contributing-to-the-project).
+If there is an option you wish to modify but it is not yet supported [raise an issue](https://github.com/henri/spb/issues) or submit a [pull request](https://github.com/henri/spb/blob/main/README.md#rocket-contributing-to-the-project).
 
 
 <br>
@@ -690,7 +700,7 @@ Mild testing has been completed on the following operating systems :
   <a href="https://github.com/henri/spb/blob/main/README.md#triangular_flag_on_post-compatibility" ><img src="https://henri.github.io/spb/spb-compatability.png" width="30%"></a>
 </p>
 
-  > Each operating system section listed below provides instructions for installing SPB dependencies using the terminal. At present the SPB installer will not automatically install dependencies. That is left to you. SPB will not work correctly without the dependencies installed on your system. Either use the instructions below for your operating system or install dependencies using your own prefered approach.
+  > Each operating system section listed below provides instructions for installing SPB dependencies using the terminal. At present the SPB installer will not automatically install dependencies. That is left to you. SPB will not work correctly without the dependencies installed on your system. Either use the instructions below for your operating system or install dependencies using your own preferred approach.
 
   > <b>If you have an operating system which is not listed below as long as you are able to install the dependencies then SPB will likely work just fine</b>.
 
