@@ -577,7 +577,7 @@ Templates allow you to run browsers in a more standard browser mode but to still
 As mentioned [above](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) the default location for SPB template data is : <br>
 ```~/bin/spb-templates/```
 
-Backup the directory above ; unless you have specified different locations using the :<br>
+Backup the directory ```~/bin/spb-templates/``` unless you have specified different locations using the
 ```--template-path``` argument.
 
 <br>
