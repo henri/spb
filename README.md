@@ -202,7 +202,7 @@ The way SPB accomplishes this isolation is is by storing the browser data direct
 
 > <sub> NOTE : With each browser instance being independently configurable ; you may choose to setup each browser instance with a focus on that specific task. For example : within your Claude browser instance opening a new tab or new window could start a brand new web chat. The key take away is you are able to configure each instance in a way which works well for you for that specific task.<br></sub>
 
-If you want to further isolate these sessions from one and other, run SPB within remote machine(s), virtual machines, [name spaces](https://github.com/henri/spb/tree/main/350.extras), jails, sandboxes and more. Availability of isolation technology is sometimes operating system specific.
+If you want to further isolate these sessions from one and other, run SPB within remote machine(s), virtual machines, using [name spaces](https://github.com/henri/spb/tree/main/350.extras), jails, sandboxes and more. Availability of isolation technology is sometimes operating system specific.
 
 Advantages of using isolated web browser sessions include :
 
@@ -213,7 +213,7 @@ Advantages of using isolated web browser sessions include :
      - Linux Mint includes a graphical tool called WebApps (installed via ```sudo apt install webapp-manager```) and this also offers a similar functionality but it is not able to be controlled from the command line (at the time of writing).
    - Reduce tracking between providers and web sessions
      - Keep different tasks separate within a dedicated browser instance
-     - Unlike switching between browser profiles SPB makes running run two or more sessions simultanusly easy
+     - Unlike switching between browser profiles SPB makes running run two or more sessions simultaneously easy
     
 #### Isolation of Browser Tasks
 
