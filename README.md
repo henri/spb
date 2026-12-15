@@ -993,7 +993,7 @@ SPB (start private browser) is able to start multiple private browsers. But do n
 
 SPB [removes the web browser data from disk](https://github.com/henri/spb/blob/main/README.md#spb-templating-support). However, keep in mind that data removed from a disks index may still be recoverable. Also, SPB makes zero effort dealing with data stored in memory such as file system caches or system memory which may have been [written to swap](https://en.wikipedia.org/wiki/Memory_paging).
 
-In the event additional privacy is required consider running SPB within a remote machine, VM, name space isolation or some other isolation approach. Most importantly in the event additional privacy is required ; consider the following projects :
+In the event additional privacy is required consider running SPB within a remote machine, VM, using name space isolation (LINUX) or some other isolation approach. Most importantly in the event additional privacy is required ; also consider the following projects :
 
   * [Tails](https://tails.net/)
   * [Whonix](https://www.whonix.org/)
