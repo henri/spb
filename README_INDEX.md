@@ -80,8 +80,8 @@ SPB is your **[web browser](https://github.com/henri/spb/blob/main/README.md#sun
 
 # :ocean: Fine print
 
-<sub> * [Brave](https://brave.com/) is the default<br></sub>
-<sub> ** By default, SPB [deletes web related data](https://github.com/henri/spb/blob/main/README.md#warning-disclaimer) upon browser close ; data is deleted from your the local system<br></sub>
+<sub> * [Brave](https://brave.com/) is the [default web browser](https://github.com/henri/spb/blob/main/README.md#sunrise-browser-support).<br></sub>
+<sub> ** By default SPB will [delete web session data](https://github.com/henri/spb/blob/main/README.md#warning-disclaimer) from your the local system upon browser close.<br></sub>
 <sub> *** Hence all the ocean references<br></sub>
 
 
