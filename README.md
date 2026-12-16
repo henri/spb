@@ -752,7 +752,7 @@ Mild testing has been completed on the following operating systems :
         ```
         - [Linux Mint](https://www.linuxmint.com/)
           ```
-            sudo apt-get update && sudo apt-get install git fish coreutils gcp screen fZf
+            sudo apt-get update && sudo apt-get install git fish coreutils gcp screen fzf
             curl -fsS https://dl.brave.com/install.sh | sh
           ```
         - [Spaced Linux](https://spacedlinux.com/)
