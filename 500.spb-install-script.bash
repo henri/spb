@@ -47,6 +47,7 @@
 # version 2.5 - Updated the update URL
 # version 2.6 - Improved support for modern macOS versions
 # version 2.7 - Updated fish snippits pull repository
+# version 2.8 - Updated .bash_alias as the suggestion for aliass to .bash_aliases
 #
 
 # enviroment varibles setup
@@ -448,10 +449,10 @@ if $(which fish 1>/dev/null 2>/dev/null) && [[ ! -e ~/.config/fish/functions/spb
     echo "       https://gist.github.com/henri/4f034f04b35c01e089e98350c902bda8"
     echo ""
 fi
-if $(which bash 1>/dev/null 2>/dev/null) && ! $(grep --silent start-private-browser ~/.bash_alias 2>/dev/null)  ; then
+if $(which bash 1>/dev/null 2>/dev/null) && ! $(grep --silent start-private-browser ~/.bash_aliases 2>/dev/null)  ; then
     print_command_header
     echo "     - bash"
-    echo "       echo alias start-private-browser=\"~/bin/start-private-browser.bash\" >> ~/.bash_alias && sync && . ~/.bash_alias"
+    echo "       echo alias start-private-browser=\"~/bin/start-private-browser.bash\" >> ~/.bash_aliases && sync && . ~/.bash_aliases"
     echo ""
 fi
 if $(which zsh 1>/dev/null 2>/dev/null) && $(ps -a | grep --silent zsh) && ! $(grep --silent start-private-browser ~/.zsh_alias 2>/dev/null)  ; then
