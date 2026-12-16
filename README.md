@@ -872,7 +872,15 @@ SPB is hosted on GitHub :octocat: and as such the infrastructure (will soon) sit
 
 <br/>
 
+### :eight_spoked_asterisk: Running SPB Remotely
 
+Running SPB on a remote system, VM or using some other kind of isolation provides an additional layer to the sandbox which browsers typically ship with.
+
+#### X Forwarding
+
+You can start SPB on a remote system and forward the window back to your local system if you are running X11. The most basic approach is shown below. The remote system must support X forwarding for this to work.
+
+``` ssh -X <username>@<remote-host> start-private-browser ```
 
 ### :arrows_counterclockwise: Automate Installation and Updates
 
