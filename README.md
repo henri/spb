@@ -172,7 +172,7 @@ Imagine you have two (or more) computers and on each of these computers you star
 
 It is possible to run isolated web browser sessions on a single machine by starting multiple different web browsers. For example you could run FireFox and Brave on the same computer (these two browsers are now somewhat isolated). Although they are running under the same user account they are not sharing [cookies](https://github.com/henri/spb/blob/main/README.md#cookie-what-are-cookies) (as one example).
 
-SPB (Start Private Browser) gives you the ability to quickly start multiple isolated instances of the same web browser under the same account. 
+SPB (Start Private Browser) gives you the ability to quickly start multiple isolated instances of the same web browser under the same account. In addition, it is a way to start sessions on [remote](https://github.com/henri/spb/blob/main/README.md#eight_spoked_asterisk-running-spb-remotely) systems ; to provide additional isolation and safety protections.
 
 Examples of using SPB to start isolated sessions - assumes FISH shell :
 
