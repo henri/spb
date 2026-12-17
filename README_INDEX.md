@@ -11,11 +11,11 @@ SPB is your **[web browser](https://github.com/henri/spb/blob/main/README.md#sun
 
   - [Harness the power](https://github.com/henri/spb/blob/main/README.md#shield-privacy) of [isolated web sessions](https://github.com/henri/spb/blob/main/README.md#sailboat-what-are-isolated-web-sessions).
   
-  - Spawn a new isolated browser<sup> *</sup> instance by running : [```spb```](https://github.com/henri/spb#fish-shell-wrappers) 
+  - Spawn a new isolated [browser](https://github.com/henri/spb/blob/main/README_INDEX.md#ocean-fine-print)<sup> *</sup> instance by running : [```spb```](https://github.com/henri/spb#fish-shell-wrappers) 
 
-  - Close that browser instance to delete<sup> **</sup> associated web data 
+  - Close that browser instance to [delete](https://github.com/henri/spb/blob/main/README_INDEX.md#ocean-fine-print)<sup> **</sup> associated web data 
   
-  - Tight [FISH](https://fishshell.com/)<sup> ***</sup> shell integration assists you with management of your web browser sessions.
+  - Tight [FISH](https://github.com/henri/spb/blob/main/README_INDEX.md#ocean-fine-print)<sup> ***</sup> shell integration assists you with management of your web browser sessions.
 
   - Built-in [templating](https://github.com/henri/spb/blob/main/README.md#spb-templating-support) provides [additional layers of control](https://github.com/henri/spb/blob/main/README.md#raising_hand-why-is-spb-needed) over your web browsing environments.  
   
@@ -82,7 +82,7 @@ SPB is your **[web browser](https://github.com/henri/spb/blob/main/README.md#sun
 
 <sub> * [Brave](https://brave.com/) is the [default web browser](https://github.com/henri/spb/blob/main/README.md#sunrise-browser-support).<br></sub>
 <sub> ** By default SPB will [delete web session data](https://github.com/henri/spb/blob/main/README.md#warning-disclaimer) from your the local system upon browser close.<br></sub>
-<sub> ***Tight fish shell integration ; hence all the ocean references<br></sub>
+<sub> ***Tight [fish shell](https://fishshell.com/) integration ; hence all the ocean references<br></sub>
 
 
 
