@@ -148,7 +148,7 @@ Creates a new template called *"perplexity"* : ```spb --standard --new-template 
         - support for starting [Tor](https://github.com/henri/spb/blob/main/README.md#fish-shell-wrappers) session
       - custom scripts
       - [automation scripts](https://github.com/henri/spb/tree/main/350.extras)
-  - Supports running on a remote or isolated machine for increased sandbox protection
+  - Supports running on local, [remotely isolated systems](https://github.com/henri/spb/blob/main/README.md#eight_spoked_asterisk-running-spb-remotely) for increased sandbox protection
   - Browser internet connectivity control
     - [proxy access](https://github.com/henri/spb/blob/main/README.md#proxy-settings)
     - pre and post browser load [scripting hooks](https://github.com/henri/spb/blob/main/README.md#available-enviroment-varables-spb-configuration-file)
@@ -163,7 +163,7 @@ Creates a new template called *"perplexity"* : ```spb --standard --new-template 
 
 ### :sailboat: What are Isolated Web Sessions?
 
-Imagine you have two (or more) computers and on each of these computers you start a web browser. Assuming you do not log into anything within any browser, these web sessions are now somewhat isolated (running on two or more physically sperate computer systems).
+Imagine you have two (or more) computers and on each of these computers you start a web browser. Assuming you do not log into anything within any browser, these web sessions are now somewhat isolated (running on two or more physically separated computer systems).
 
 It is possible to run isolated web browser sessions on a single machine by starting multiple different web browsers. For example you could run FireFox and Brave on the same computer (these two browsers are now somewhat isolated). Although they are running under the same user account they are not sharing [cookies](https://github.com/henri/spb/blob/main/README.md#cookie-what-are-cookies) (as one example).
 
@@ -202,7 +202,7 @@ The way SPB accomplishes this isolation is is by storing the browser data direct
 
 > <sub> NOTE : With each browser instance being independently configurable ; you may choose to setup each browser instance with a focus on that specific task. For example : within your Claude browser instance opening a new tab or new window could start a brand new web chat. The key take away is you are able to configure each instance in a way which works well for you for that specific task.<br></sub>
 
-If you want to further isolate these sessions from one and other, run SPB within remote machine(s), virtual machines, using [name spaces](https://github.com/henri/spb/tree/main/350.extras), jails, sandboxes and more. Availability of isolation technology is sometimes operating system specific.
+If you want to further isolate these sessions from one and other, run SPB within [remote](https://github.com/henri/spb/blob/main/README.md#eight_spoked_asterisk-running-spb-remotely) machine(s), [virtual machines](https://github.com/henri/spb/blob/main/README.md#eight_spoked_asterisk-running-spb-remotely), using [name spaces](https://github.com/henri/spb/tree/main/350.extras), jails, sandboxes and more. Please note, availability of isolation technologies is operating system specific.
 
 Advantages of using isolated web browser sessions include :
 
@@ -982,7 +982,7 @@ The use cases for this SPB are immense and include :
   - Load-testing (especially with parallelization automation)
   - Dedicated agent task isolation
   - Privacy ; or just having multiple tabs which are not related in terms of [cookies](https://github.com/henri/spb/blob/main/README.md#cookie-what-are-cookies) etc.
-  - Simplified remote browser isolation
+  - Simplified [remote](https://github.com/henri/spb/blob/main/README.md#eight_spoked_asterisk-running-spb-remotely) browser isolation
   - Research (especially with automation)
   - Quick and repeatable setup of isolated web browsers sessions
 
@@ -1013,7 +1013,7 @@ SPB (start private browser) is able to start multiple private browsers. But do n
 
 SPB [removes the web browser data from disk](https://github.com/henri/spb/blob/main/README.md#spb-templating-support). However, keep in mind that data removed from a disks index may still be recoverable. Also, SPB makes zero effort dealing with data stored in memory such as file system caches or system memory which may have been [written to swap](https://en.wikipedia.org/wiki/Memory_paging).
 
-In the event additional privacy is required consider running SPB within a remote machine, VM, using name space isolation (LINUX) or some other isolation approach. Most importantly in the event additional privacy is required ; also consider the following projects :
+In the event additional privacy is required consider running SPB within a [remote machine](https://github.com/henri/spb/blob/main/README.md#eight_spoked_asterisk-running-spb-remotely), VM, using name space isolation (LINUX) or some other isolation approach. Most importantly in the event additional privacy is required ; also consider the following projects :
 
   * [Tails](https://tails.net/)
   * [Whonix](https://www.whonix.org/)
