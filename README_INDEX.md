@@ -82,7 +82,7 @@ SPB is your **[web browser](https://github.com/henri/spb/blob/main/README.md#sun
 
 <sub> * [Brave](https://brave.com/) is the [default web browser](https://github.com/henri/spb/blob/main/README.md#sunrise-browser-support).<br></sub>
 <sub> ** By default SPB will [delete web session data](https://github.com/henri/spb/blob/main/README.md#warning-disclaimer) from your the local system upon browser close.<br></sub>
-<sub> ***Ready for the 1990's. Tight [fish shell](https://fishshell.com/) integration ; hence all the ocean references.<br></sub>
+<sub> *** Ready for the 1990's. SPB has tight [fish shell](https://fishshell.com/) integration ; hence all the ocean references.<br></sub>
 
 
 
