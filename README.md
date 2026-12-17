@@ -83,6 +83,11 @@ More than just software. This project also attempts to be an reference for anyon
 <br/>
 
 <hr><br>
+
+<p align="center">
+  <a href="https://github.com/henri/spb/"><img src="https://henri.github.io/spb/SPB_logo_with_text_with_boarder_tranparent_v1.png" width="30%"></a>
+</p>
+
 <p align="center">SPB features extensive online documentation.<br><b>Looking for something specific?</b> &nbsp; Check out the helpful <a href="https://github.com/henri/spb/blob/main/README_INDEX.md">SPB Index</a>.</p>
 <p align="center">&nbsp; Wondering why SPB is important? &nbsp;<br> Check out out the "<a href="https://github.com/henri/spb/blob/main/README.md#raising_hand-why-is-spb-needed">Why SPB is needed?</a>" section below.</p>
 <br>
