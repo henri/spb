@@ -883,7 +883,7 @@ Running SPB on a remote system, VM or using some other kind of isolation provide
 
 #### X Forwarding
 
-You can start SPB on a remote system and forward the window back to your local system if you are running X11. The most basic approach is shown below. The remote system must support X forwarding for this to work.
+You can start SPB on a remote system and forward the window back to your local system if you are running X11. The most basic approach is shown below. The remote system must support X forwarding for this to work. Also, note that for streaming video you will want a fairly high bandwidth connection to the remote system.
 
 ``` ssh -X <username>@<remote-host> start-private-browser ```
 
