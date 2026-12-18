@@ -966,7 +966,9 @@ If you would like to use a single proxy when checking for updates, it is recomme
 
 Different web browsers may or may not respect the proxy environment variables. [Browser specific notes](https://github.com/henri/spb/blob/main/901.notes_browser_specific.md) are available regarding the use of individual proxies.
 
-The [configuration-examples](https://github.com/henri/spb/blob/main/300.configuration-examples/README.md) also contain examples for setting up proxies for specific browsers within the SPB [configuration file](https://github.com/henri/spb/blob/main/README.md#spb-configuration-file).
+The [configuration-examples](https://github.com/henri/spb/blob/main/300.configuration-examples/README.md) directory includes SPB configuration examples for setting up proxies for specific browsers.
+
+Lean more about the [SPB configuration file](https://github.com/henri/spb/blob/main/README.md#spb-configuration-file).
 
 <br/>
 
